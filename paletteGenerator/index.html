@@ -4,13 +4,82 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="src/style.css">
-    <title>palettgenerator</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="src\style\style.css">
+    <title>Color Palette Generator</title>
   </head>
-  <body>
+  <body style="background: linear-gradient(135deg, #D676BA
+, #DBC87E)">
+    <div class="container">
+      <h1>Color Palette Generator</h1>
+<div class="paletteContainer">
+  <!-- ----------------------------------------------------------------------- -->
+  <!--                              Color Box One                              -->
+  <!-- ----------------------------------------------------------------------- -->
+      <div class="colorContainer">
+        <div class="color" style="background-color: #D676BA
+"></div>
+        <div class="color-info">
+          <span class="hexValue">#D676BA</span>
+          <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+        </div>
+      </div>
 
+<!-- ----------------------------------------------------------------------- -->
+<!--                              Color Box Two                              -->
+<!-- ----------------------------------------------------------------------- -->
+      <div class="colorContainer">
+        <div class="color" style="background-color: #DBC87E"></div>
+        <div class="color-info">
+          <span class="hexValue">#DBC87E</span>
+          <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+        </div>
+      </div>
 
+<!-- ----------------------------------------------------------------------- -->
+<!--                              Color Box Three                             -->
+<!-- ----------------------------------------------------------------------- -->
+      <div class="colorContainer">
+        <div class="color" style="background-color: #86E0A0"></div>
+        <div class="color-info">
+          <span class="hexValue">#86E0A0</span>
+          <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+        </div>
+      </div>
 
+      <!-- ----------------------------------------------------------------------- -->
+      <!--                              Color Box Four                             -->
+<!-- ----------------------------------------------------------------------- -->
+      <div class="colorContainer">
+        <div class="color" style="background-color: #8EA0E4"></div>
+        <div class="color-info">
+          <span class="hexValue">#8EA0E4</span>
+          <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+        </div>
+      </div>
+
+<!-- ----------------------------------------------------------------------- -->
+<!--                              Color Box Five                             -->
+<!-- ----------------------------------------------------------------------- -->
+      <div class="colorContainer">
+        <div class="color" style="background-color: #97A8E8"></div>
+        <div class="color-info">
+          <span class="hexValue">#97A8E8</span>
+          <i class="far fa-copy copy-btn" title="Copy to clipboard"></i>
+        </div>
+      </div>
+    </div>
+
+      <button class="generate" id="generate" style="background: linear-gradient(45deg, #86E0A0, #8EA0E4);">Generate Colors <i class="fas fa-sync-alt"></i></button>
+    </div>
+
+    
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>
